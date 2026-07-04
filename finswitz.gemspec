@@ -4,7 +4,7 @@ require_relative "lib/finswitz/version"
 
 Gem::Specification.new do |spec|
   spec.name          = "finswitz"
-  spec.version       = "1.0.0"
+  spec.version       = "1.1.0"
   spec.authors       = ["Taiwo Ayomide TBWLJ"]
   spec.email         = ["taiwoayomide202@gmail.com"]
 
